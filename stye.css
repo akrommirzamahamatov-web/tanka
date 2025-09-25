@@ -1,0 +1,24 @@
+body{
+    background-color: #2A5D5A;
+}
+ 
+.title{
+    width: 590px;
+    color: white;
+    text-align: center;
+    background-color: #311313;
+    margin: 20px auto ;
+    padding: 10px 20px ;
+}
+.box{
+    border: 10px solid red;
+    background-color: black;
+
+}
+.tanka{
+    background-color: #1FE8B7;
+    margin: 20px;
+    padding: 10px 20px;
+    
+
+}
